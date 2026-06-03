@@ -1,0 +1,24 @@
+class BTreeSplitDemo {
+    static final int MAX_KEYS = 127;
+ 
+    public static void main(String[] args) {
+        int currentKeys = 127;
+        int newKey = 128;
+ 
+        System.out.println("Leaf Page Before Insert: " + currentKeys + " keys");
+ 
+        if (currentKeys == MAX_KEYS) {
+            System.out.println("Leaf Page Full!");
+            System.out.println("Performing Page Split...");
+ 
+            int leftPageKeys  = 64;
+            int rightPageKeys = 64;
+            int promotedKey   = 65;
+ 
+            System.out.println("Left Page Keys  : " + leftPageKeys);
+            System.out.println("Right Page Keys : " + rightPageKeys);
+            System.out.println("Promoted Key    : K" + promotedKey);
+            System.out.println("Parent Updated Successfully");
+        }
+    }
+}
